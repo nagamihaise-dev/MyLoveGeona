@@ -1,0 +1,353 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+
+
+.wrapper {
+  width: 100%;
+  background: #f3f4f4;
+  min-height: 100%;
+  overflow: hidden;
+  text-align: center;
+  position: relative; /* Added: Required for absolute positioning of hearts */
+}
+
+.x1 {
+  left: 5%;
+  -webkit-transform: scale(0.9);
+  -moz-transform: scale(0.9);
+  transform: scale(0.9);
+  opacity: 0.6;
+  -webkit-animation: moveclouds 15s linear infinite, sideWays 4s ease-in-out infinite alternate;
+  -moz-animation: moveclouds 15s linear infinite, sideWays 4s ease-in-out infinite alternate;
+  animation: moveclouds 15s linear infinite, sideWays 4s ease-in-out infinite alternate;
+}
+
+.x2 {
+  left: 25%;
+  -webkit-transform: scale(0.6);
+  -moz-transform: scale(0.6);
+  transform: scale(0.6);
+  opacity: 0.9;
+  -webkit-animation: moveclouds 25s linear infinite, sideWays 5s ease-in-out infinite alternate;
+  -moz-animation: moveclouds 25s linear infinite, sideWays 5s ease-in-out infinite alternate;
+  animation: moveclouds 25s linear infinite, sideWays 5s ease-in-out infinite alternate;
+}
+
+.x3 {
+  left: 55%;
+  -webkit-transform: scale(0.8);
+  -moz-transform: scale(0.8);
+  transform: scale(0.8);
+  opacity: 0.8;
+  -webkit-animation: moveclouds 20s linear infinite, sideWays 4s ease-in-out infinite alternate;
+  -moz-animation: moveclouds 20s linear infinite, sideWays 4s ease-in-out infinite alternate;
+  animation: moveclouds 20s linear infinite, sideWays 4s ease-in-out infinite alternate;
+}
+
+.x4 {
+  left: 72%;
+  -webkit-transform: scale(0.75);
+  -moz-transform: scale(0.75);
+  transform: scale(0.75);
+  opacity: 0.9;
+  -webkit-animation: moveclouds 18s linear infinite, sideWays 2s ease-in-out infinite alternate; /* Fixed: "0zs" -> "2s" */
+  -moz-animation: moveclouds 18s linear infinite, sideWays 2s ease-in-out infinite alternate;
+  animation: moveclouds 18s linear infinite, sideWays 2s ease-in-out infinite alternate;
+}
+
+.x5 {
+  left: 88%;
+  -webkit-transform: scale(0.8);
+  -moz-transform: scale(0.8);
+  transform: scale(0.8);
+  opacity: 0.3;
+  -webkit-animation: moveclouds 7s linear infinite, sideWays 1s ease-in-out infinite alternate;
+  -moz-animation: moveclouds 7s linear infinite, sideWays 1s ease-in-out infinite alternate;
+  animation: moveclouds 7s linear infinite, sideWays 1s ease-in-out infinite alternate;
+}
+
+.x6 {
+  left: 33%;
+  opacity: 1;
+  -webkit-animation: moveclouds 10s linear infinite, swayWays 9s ease-in-out infinite alternate; /* Fixed: Consistent durations, removed duplicate/conflicting line */
+  -moz-animation: moveclouds 10s linear infinite, swayWays 9s ease-in-out infinite alternate;
+  animation: moveclouds 10s linear infinite, swayWays 9s ease-in-out infinite alternate;
+}
+
+@-webkit-keyframes moveclouds {
+  0% {
+    top: 500px;
+  }
+  100% {
+    top: -500px;
+  }
+}
+
+@keyframes moveclouds {
+  0% {
+    top: 500px;
+  }
+  100% {
+    top: -500px;
+  }
+}
+
+@-webkit-keyframes sideWays {
+  0% {
+    margin-left: 0px;
+  }
+  100% {
+    margin-left: 50px;
+  }
+}
+
+@keyframes sideWays {
+  0% {
+    margin-left: 0px;
+  }
+  100% {
+    margin-left: 50px;
+  }
+}
+
+@-webkit-keyframes swayWays { /* Added: WebKit prefix for swayWays */
+  0% {
+    -webkit-transform: rotate(12deg);
+    transform: rotate(12deg);
+    left: -0.3%;
+  }
+  33% {
+    -webkit-transform: rotate(-2deg);
+    transform: rotate(-2deg);
+    left: 0.7%;
+  }
+  100% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+    left: -12%;
+  }
+}
+
+@keyframes swayWays {
+  0% {
+    transform: rotate(12deg);
+    left: -0.3%;
+  }
+  33% {
+    transform: rotate(-2deg);
+    left: 0.7%;
+  }
+  100% {
+    transform: rotate(0deg);
+    left: -12%;
+  }
+}
+
+/* HEART CODE */
+.altheart {
+  background: url("http://static.indigoimages.ca/2016/shop/113439_img25_twotoneheart.png") no-repeat center;
+  width: 24px;
+  height: 21px;
+  position: absolute; /* Fixed: Changed from relative to absolute for animations */
+  display: block;
+}
+
+.heart {
+  position: absolute; /* Fixed: Changed from relative to absolute for animations */
+  width: 36px; /* Added: Required for heart shape */
+  height: 30px; /* Added: Required for heart shape */
+}
+
+.heart:before,
+.heart:after {
+  position: absolute;
+  content: "";
+  left: 18px; /* Correct for :before */
+  top: 0;
+  width: 18px;
+  height: 30px;
+  background: #CC2022;
+  -moz-border-radius: 30px 30px 0 0;
+  border-radius: 30px 30px 0 0;
+  -webkit-transform: rotate(-45deg);
+  -ms-transform: rotate(-45deg);
+  transform: rotate(-45deg);
+  -webkit-transform-origin: 0 100%;
+  -ms-transform-origin: 0 100%;
+  transform-origin: 0 100%;
+}
+
+.heart:after {
+  left: 0; /* Correct for :after */
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+  -webkit-transform-origin: 100% 100%;
+  -ms-transform-origin: 100% 100%;
+  transform-origin: 100% 100%;
+}
+#passcode-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(to bottom, #ffcccc, #ffe6e6);
+}
+
+#homepage {
+    padding: 20px;
+}
+
+header {
+    background-color: #ff6666;
+    color: white;
+    padding: 10px;
+}
+
+nav button {
+    margin: 0 10px;
+    padding: 10px;
+    background-color: #ff9999;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+nav button:hover {
+    background-color: #ffcccc;
+}
+
+.section {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.playlist {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+textarea {
+    width: 100%;
+    height: 200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#loader {
+    display: none;       /* Hides the animation initially */
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* ---- GALLERY LAYOUT ---- */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ---- POLAROID STYLE + HEART BORDERS ---- */
+.gallery-container .polaroid {
+    background: white;
+    padding: 12px 12px 25px;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* floating animation */
+@keyframes float {
+    0%   { transform: translateY(0) rotate(-2deg); }
+    50%  { transform: translateY(-10px) rotate(-3deg); }
+    100% { transform: translateY(0) rotate(-2deg); }
+}
+
+/* HEARTS ON CORNERS */
+.gallery-container .polaroid::before,
+.gallery-container .polaroid::after {
+    content: "❤";
+    font-size: 18px;
+    color: #ff5a7d;
+    position: absolute;
+}
+
+.gallery-container .polaroid::before {
+    top: -10px;
+    left: -10px;
+}
+
+.gallery-container .polaroid::after {
+    bottom: -10px;
+    right: -10px;
+}
+
+/* ---- IMAGE INSIDE POLAROID ---- */
+.gallery-container img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* hover effect */
+.gallery-container .polaroid:hover {
+    transform: scale(1.05) rotate(0deg);
+    box-shadow: 0px 10px 25px rgba(255, 80, 120, 0.4);
+}
+
+.gallery-container img:hover {
+    transform: scale(1.08);
+}
+
+
+
+.heart-loader {position: absolute; left: 50%; top: 50%; width:300px; height:300px; margin-left:-150px; margin-top:-150px; overflow: visible;}
+.heart-loader__group {transform-origin: 0 90px; animation: group-anim 7s .1s infinite;}
+.heart-loader__square {stroke: grey; stroke-dasharray:240; stroke-dashoffset:240; animation: square-anim 7s .1s infinite;}
+.heart-loader__circle {stroke: grey; stroke-dasharray:188.522; stroke-dashoffset:188.522; transform-origin:60px 30px;}
+.heart-loader__circle.m--left {animation: left-circle-anim 7s .1s infinite;}
+.heart-loader__circle.m--right {animation: right-circle-anim 7s .1s infinite;}
+.heart-loader__heartPath {stroke:#db3434; fill:transparent; stroke-dasharray:308.522; stroke-dashoffset:308.522; animation: heart-anim 7s .1s infinite;}
+
+@keyframes square-anim {12%{stroke-dashoffset:0;} 43%{opacity:1;} 85%{opacity:0;} 100%{opacity:0;}}
+@keyframes left-circle-anim {12%{stroke-dashoffset:188.522;} 31%{stroke-dashoffset:0;} 41%{transform:translateY(-30px);} 43%{opacity:1;} 85%{opacity:0;} 100%{opacity:0;}}
+@keyframes right-circle-anim {12%{stroke-dashoffset:188.522;} 31%{stroke-dashoffset:0;} 41%{transform:translateX(30px);} 43%{opacity:1;} 85%{opacity:0;} 100%{opacity:0;}}
+@keyframes group-anim {43%{transform:rotate(0);} 54%{transform:rotate(-45deg);} 90%{opacity:1;} 97%{opacity:0;} 100%{opacity:0;}}
+@keyframes heart-anim {55%{stroke-dashoffset:308;} 70%{stroke-dashoffset:0;} 87%{fill:#db3434;} 100%{fill:#db3434;}}
+
+

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Letter Website</title>
+    <link rel="stylesheet" href="mySun.css">
+</head>
+<body>
+    <div id="passcode-screen">
+        <h1>Enter Passcode</h1>
+        <input type="password" id="passcode-input" placeholder="Enter passcode">
+        <button id="submit-passcode">Submit</button>
+        <p id="error-message" style="color: red; display: none;">Incorrect passcode. Try again.</p>
+    </div>
+
+
+<div id="loader">
+<svg class="heart-loader" viewBox="0 0 90 90">
+  <g class="heart-loader__group">
+    <path class="heart-loader__square" fill="none" d="M0,30 0,90 60,90 60,30z"/>
+    <path class="heart-loader__circle m--left" fill="none" d="M60,60 a30,30 0 0,1 -60,0 a30,30 0 0,1 60,0"/>
+    <path class="heart-loader__circle m--right" fill="none" d="M60,60 a30,30 0 0,1 -60,0 a30,30 0 0,1 60,0"/>
+    <path class="heart-loader__heartPath" stroke-width="2" d="M60,30 a30,30 0 0,1 0,60 L0,90 0,30 a30,30 0 0,1 60,0"/>
+  </g>
+</svg>
+</div>
+
+<div class="wrapper">
+    <div class="heart x1"></div>
+    <div class="heart x2"></div>
+    <div class="heart x3"></div>
+    <div class="heart x4"></div>
+    <div class="heart x5"></div>
+    <div class="altheart x6"></div>
+</div>
+
+
+    <div id="homepage" style="display: none;">
+        <header>
+            <h1>My Love Letter</h1>
+            <nav>
+                <button onclick="showSection('love-letter')">Love Letter</button>
+                <button onclick="showSection('music')">Music</button>
+                <button onclick="showSection('notes')">Notes</button>
+                <button onclick="showSection('gallery')">Gallery</button>
+            </nav>
+        </header>
+
+        <main>
+            <section id="love-letter" class="section">
+                <h2>Love Letter</h2>
+                <button id="reveal-letter">Click to Read My Letter</button>
+                <p id="letter-message" style="display: none;">
+                    My dearest,<br>
+                    I love you more than words can say. You've made my world brighter every day. You have loved parts of me that I didn't even love, you became my happiness, my joy, my light, my sun. Geo never ever have I loved someone like how I love you. You will always have a special place in my heart. You taught me how to see myself, how to express myself, and how to love myself, Forever yours.
+
+                    Tinatanong mo dati bakit ambilis ko mainlove sayo, it's because you made me feel love like I have never had before, you made me feel seen those small things, my day is always beautiful with you by my side. Your childishness, your maturity, your insecurities I will love them and always love them.
+                </p>
+
+              
+            </section>
+
+            <section id="music" class="section" style="display: none;">
+                <h2>Music Playlist</h2>
+                <div class="playlist">
+                    <iframe src="https://open.spotify.com/embed/track/4iV5W9uYEdYUVa79Axb7Rh" width="300" height="380" frameborder="0" allowtransparency="true" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <iframe src="https://open.spotify.com/embed/track/0tgVpDi06FyKpA1z0VMD4v" width="300" height="380" frameborder="0" allowtransparency="true" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4LlcehDkplP0BIimgnUBHY?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe src="https://open.spotify.com/embed/track/0HAG6nIiEKd75yGpovuSJQ?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/410fyfFghBsxNu45LiNJ24?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2v6jmF6VQWS96x6tSg05IC?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6wcjLOGIdmw8BUaRho4c9L?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/60mzK1F8VTNfWGaSFprYfI?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7gfrASeOt73YWvpIv1fU8E?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/092cPwFlwBXdB3QF3X469W?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/42A9RtOizRYgILd4muMvto?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0ZjUsCjNYT44uFboVtWCFJ?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6yg1TBprL3PElQloKLf6KZ?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3IAiANECnJXbojMlUvDaco?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6LnIHraJReN4rPHgGWwSss?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2PCEvnMVqgUgq9RmmXWHvk?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6LnIHraJReN4rPHgGWwSss?utm_source=generator" width="300%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+            </section>
+
+            <section id="notes" class="section" style="display: none;">
+                <h2>Write anything that bothers you love</h2>
+                <textarea id="notes-textarea" placeholder="Write your notes here..."></textarea>
+                <button onclick="saveNotes()">Save Notes</button>
+                <p id="save-status"></p>
+            </section>
+
+            <section id="gallery" class="section" style="display: none;">
+    <h2>Gallery</h2>
+
+    <div class="gallery-container">
+        <div class="polaroid">
+        <img src="images/589617151_1225974012913769_5695535142728567368_n.jpg" alt="Memory 1">
+        </div>
+
+                <div class="polaroid">
+
+        <img src="images/589899820_2046039192602473_6636992837017420938_n.jpg" alt="Memory 2">
+                </div>
+                <div class="polaroid">
+        <img src="images/589964896_1578535969825155_3484531220496792321_n.jpg" alt="Memory 3">
+                </div>
+                                <div class="polaroid">
+        <img src="images/592043894_842966975262799_6968027411077166606_n.jpg" alt="Memory 4">
+</div>
+                        <div class="polaroid">
+        <img src="images/592752403_1731851371553256_1630178668237034381_n.jpg" alt="Memory 5">
+        
+    </div>
+               <h1> More memories to come my Love</h1>
+
+</section>
+
+    <script src="mySun.js"></script>
+</body>
+</html>
